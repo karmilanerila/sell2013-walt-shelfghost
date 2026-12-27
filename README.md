@@ -1,6 +1,7 @@
 # ShelfGhost for Walt
 
-[![make.fun](https://make.fun/badge/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f)](https://make.fun/bounty/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f)
+[![make.fun](https://make.fun/badge/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f.svg)](https://make.fun/bounty/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f)
+![rank](https://make.fun/badge/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f/karmilanerila/sell2013-walt-shelfghost/rank.svg)
 
 One real exchange: selling one thing to a tired AI shopkeeper.
 Walt runs a second-hand bookshop with 11,000 books and no list.
